@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306mm" height="226mm" viewBox="0 0 306 226">
+<title>box inner lid artwork</title>
+<desc>Vector source, millimetre units. Layers: art.</desc>
+<defs></defs>
+<g id="page" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Noto Sans SC, Source Han Sans SC, sans-serif">
+<g id="art">
+<rect x="0" y="0" width="306" height="226" fill="#E8DCC8" stroke="none"/>
+<rect x="0" y="0" width="6" height="226" fill="#1F2A44" stroke="none"/>
+<text x="153" y="92" font-size="12.5" fill="#1F2A44" text-anchor="middle" xml:space="preserve">欢迎加入会员空间，从这里开始第一次对接</text>
+<line x1="83" y1="108" x2="223" y2="108" fill="none" stroke="#E4572E" stroke-width="1.2"/>
+<text x="153" y="130" font-size="8" fill="#1F2A44" text-anchor="middle" xml:space="preserve">会员空间平台</text>
+<text x="153" y="143" font-size="7" fill="#1F2A44" text-anchor="middle" xml:space="preserve">第 001 号会员</text>
+</g>
+</g></svg>

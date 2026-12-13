@@ -1,0 +1,5 @@
+REPO hygiene and reproducibility
+R.1   PASS required repo files missing = none
+R.2   PASS absolute local paths / loopback hosts in repo = 0 []
+R.3   PASS well-formed SVG sources = 8/8
+R.4   PASS repo payload = 7.1 MB (limit 40 MB)

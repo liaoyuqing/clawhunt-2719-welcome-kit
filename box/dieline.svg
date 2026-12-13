@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="841mm" height="366mm" viewBox="0 0 841 366">
+<title>gift-box dieline 1:1 (300x220x60)</title>
+<desc>Vector source, millimetre units. Layers: annot, bleed, cut, fold, insert.</desc>
+<defs></defs>
+<g id="page" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Noto Sans SC, Source Han Sans SC, sans-serif">
+<g id="bleed">
+<polygon points="89,26 389,26 389,71 434,71 434,291 389,291 389,336 89,336 89,291 44,291 44,71 89,71" fill="none" stroke="#00A0E9" stroke-width="0.25" stroke-dasharray="3 1.5 0.6 1.5"/>
+<polygon points="86,23 392,23 392,68 437,68 437,294 392,294 392,339 86,339 86,294 41,294 41,68 86,68" fill="none" stroke="#00A0E9" stroke-width="0.25" stroke-dasharray="3 1.5 0.6 1.5"/>
+<polygon points="502,26 799,26 799,54 827,54 827,271 799,271 799,299 502,299 502,271 474,271 474,54 502,54" fill="none" stroke="#00A0E9" stroke-width="0.25" stroke-dasharray="3 1.5 0.6 1.5"/>
+<polygon points="499,23 802,23 802,51 830,51 830,274 802,274 802,302 499,302 499,274 471,274 471,51 499,51" fill="none" stroke="#00A0E9" stroke-width="0.25" stroke-dasharray="3 1.5 0.6 1.5"/>
+</g>
+<g id="cut">
+<polygon points="89,26 389,26 389,71 434,71 434,291 389,291 389,336 89,336 89,291 44,291 44,71 89,71" fill="none" stroke="#000000" stroke-width="0.25"/>
+<polygon points="502,26 799,26 799,54 827,54 827,271 799,271 799,299 502,299 502,271 474,271 474,54 502,54" fill="none" stroke="#000000" stroke-width="0.25"/>
+</g>
+<g id="fold">
+<line x1="89" y1="71" x2="389" y2="71" fill="none" stroke="#E4007F" stroke-width="0.35" stroke-dasharray="2 2"/>
+<line x1="89" y1="291" x2="389" y2="291" fill="none" stroke="#E4007F" stroke-width="0.35" stroke-dasharray="2 2"/>
+<line x1="89" y1="71" x2="89" y2="291" fill="none" stroke="#E4007F" stroke-width="0.35" stroke-dasharray="2 2"/>
+<line x1="389" y1="71" x2="389" y2="291" fill="none" stroke="#E4007F" stroke-width="0.35" stroke-dasharray="2 2"/>
+<line x1="502" y1="54" x2="799" y2="54" fill="none" stroke="#E4007F" stroke-width="0.35" stroke-dasharray="2 2"/>
+<line x1="502" y1="271" x2="799" y2="271" fill="none" stroke="#E4007F" stroke-width="0.35" stroke-dasharray="2 2"/>
+<line x1="502" y1="54" x2="502" y2="271" fill="none" stroke="#E4007F" stroke-width="0.35" stroke-dasharray="2 2"/>
+<line x1="799" y1="54" x2="799" y2="271" fill="none" stroke="#E4007F" stroke-width="0.35" stroke-dasharray="2 2"/>
+</g>
+<g id="insert">
+<rect x="575.95" y="60" width="60" height="6" fill="none" stroke="#F2A900" stroke-width="0.3"/>
+<rect x="665.05" y="60" width="60" height="6" fill="none" stroke="#F2A900" stroke-width="0.3"/>
+<rect x="575.95" y="259" width="60" height="6" fill="none" stroke="#F2A900" stroke-width="0.3"/>
+<rect x="665.05" y="259" width="60" height="6" fill="none" stroke="#F2A900" stroke-width="0.3"/>
+<rect x="508" y="99.95" width="6" height="60" fill="none" stroke="#F2A900" stroke-width="0.3"/>
+<rect x="787" y="165.05" width="6" height="60" fill="none" stroke="#F2A900" stroke-width="0.3"/>
+</g>
+<g id="annot">
+<text x="605.95" y="58.4" font-size="3.2" fill="#F2A900" text-anchor="middle" xml:space="preserve">insert-a</text>
+<text x="695.05" y="58.4" font-size="3.2" fill="#F2A900" text-anchor="middle" xml:space="preserve">insert-b</text>
+<text x="605.95" y="257.4" font-size="3.2" fill="#F2A900" text-anchor="middle" xml:space="preserve">insert-c</text>
+<text x="695.05" y="257.4" font-size="3.2" fill="#F2A900" text-anchor="middle" xml:space="preserve">insert-d</text>
+<text x="511" y="98.35" font-size="3.2" fill="#F2A900" text-anchor="middle" xml:space="preserve">insert-e</text>
+<text x="790" y="163.45" font-size="3.2" fill="#F2A900" text-anchor="middle" xml:space="preserve">insert-f</text>
+<line x1="89" y1="18" x2="389" y2="18" fill="none" stroke="#8C8C8C" stroke-width="0.2"/>
+<line x1="89" y1="15.5" x2="89" y2="20.5" fill="none" stroke="#8C8C8C" stroke-width="0.25"/>
+<line x1="389" y1="15.5" x2="389" y2="20.5" fill="none" stroke="#8C8C8C" stroke-width="0.25"/>
+<text x="239" y="15" font-size="6" fill="#8C8C8C" text-anchor="middle" xml:space="preserve">300 mm</text>
+<line x1="38" y1="71" x2="38" y2="291" fill="none" stroke="#8C8C8C" stroke-width="0.2"/>
+<line x1="35.5" y1="71" x2="40.5" y2="71" fill="none" stroke="#8C8C8C" stroke-width="0.25"/>
+<line x1="35.5" y1="291" x2="40.5" y2="291" fill="none" stroke="#8C8C8C" stroke-width="0.25"/>
+<text x="35" y="181" font-size="6" fill="#8C8C8C" text-anchor="end" xml:space="preserve">220 mm</text>
+<text x="44" y="10" font-size="4.2" fill="#8C8C8C" text-anchor="start" xml:space="preserve">盖（lid）300 x 220 mm，四边折高 45 mm，1:1</text>
+<text x="474" y="12" font-size="4.2" fill="#8C8C8C" text-anchor="start" xml:space="preserve">底（base）297 x 217 mm，四边折高 28 mm，单边间隙 1.5 mm</text>
+<text x="44" y="344" font-size="5.2" fill="#1F2A44" text-anchor="start" xml:space="preserve">外尺寸 300 x 220 x 60 mm｜盖高 45 + 底高 28 - 搭接 13 = 60 mm</text>
+<text x="44" y="351" font-size="4.2" fill="#8C8C8C" text-anchor="start" xml:space="preserve">出血 3 mm（青色点划线）｜折线 1 pt 虚线｜裁切 0.25 mm 实线｜全矢量 1:1</text>
+<text x="474" y="307" font-size="4.2" fill="#F2A900" text-anchor="start" xml:space="preserve">内衬卡位 6 处（insert-a..f）：长边 2+2、短边 1+1，60 x 6 mm</text>
+<line x1="468" y1="302" x2="833" y2="302" fill="none" stroke="#8C8C8C" stroke-width="0.2"/>
+<text x="474" y="320" font-size="4.2" fill="#8C8C8C" text-anchor="start" xml:space="preserve">刀版图层：cut / fold / bleed / insert，可独立关闭；印刷面见 box-lid.pdf</text>
+<text x="239" y="184" font-size="7" fill="#8C8C8C" text-anchor="middle" xml:space="preserve">盖面印刷区 300 x 220 mm（图案见 box-lid.pdf）</text>
+<text x="650.5" y="165.5" font-size="7" fill="#8C8C8C" text-anchor="middle" xml:space="preserve">底盒内衬区 297 x 217 mm（6 处卡位）</text>
+</g>
+</g></svg>

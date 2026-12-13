@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306mm" height="226mm" viewBox="0 0 306 226">
+<title>box lid face artwork</title>
+<desc>Vector source, millimetre units. Layers: art.</desc>
+<defs></defs>
+<g id="page" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Noto Sans SC, Source Han Sans SC, sans-serif">
+<g id="art">
+<rect x="0" y="0" width="306" height="226" fill="#E8DCC8" stroke="none"/>
+<rect x="0" y="0" width="306" height="132" fill="#1F2A44" stroke="none"/>
+<rect x="0" y="132" width="306" height="3.5" fill="#E4572E" stroke="none"/>
+<circle cx="258" cy="66" r="30" fill="none" stroke="#E8DCC8" stroke-width="0.8"/>
+<circle cx="258" cy="66" r="18" fill="none" stroke="#E4572E" stroke-width="0.8"/>
+<text x="28" y="66" font-size="27" fill="#FFFFFF" text-anchor="start" xml:space="preserve">会员空间平台</text>
+<text x="29" y="88" font-size="7.5" fill="#E8DCC8" text-anchor="start" xml:space="preserve">MEMBER  SPACE  PLATFORM</text>
+<text x="28" y="172" font-size="13" fill="#1F2A44" text-anchor="start" xml:space="preserve">会员欢迎礼盒</text>
+<text x="28" y="190" font-size="7.5" fill="#1F2A44" text-anchor="start" xml:space="preserve">欢迎加入，第一次对接从这只盒子开始。</text>
+<circle cx="28" cy="205" r="1.8" fill="#E4572E" stroke="none"/>
+<circle cx="36" cy="205" r="1.8" fill="#1F2A44" stroke="none"/>
+<circle cx="44" cy="205" r="1.8" fill="#1F2A44" stroke="none"/>
+</g>
+</g></svg>

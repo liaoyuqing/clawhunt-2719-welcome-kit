@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306mm" height="226mm" viewBox="0 0 306 226">
+<title>box face 300x220 with 3 mm bleed</title>
+<desc>Vector source, millimetre units. Layers: annot, art, bleed.</desc>
+<defs></defs>
+<g id="page" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Noto Sans SC, Source Han Sans SC, sans-serif">
+<g id="bleed">
+<rect x="0" y="0" width="306" height="226" fill="#E8DCC8" stroke="none"/>
+</g>
+<g id="art">
+<rect x="3" y="3" width="300" height="120" fill="#1F2A44" stroke="none"/>
+<rect x="3" y="123" width="300" height="3" fill="#E4572E" stroke="none"/>
+<text x="153" y="60" font-size="26" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">会员空间平台</text>
+<text x="153" y="92" font-size="9" fill="#E8DCC8" text-anchor="middle" xml:space="preserve">会员欢迎礼盒 · 2026</text>
+</g>
+<g id="annot">
+<rect x="3" y="3" width="300" height="220" fill="none" stroke="#00A0E9" stroke-width="0.25" stroke-dasharray="3 1.5 0.6 1.5"/>
+<text x="3" y="250" font-size="1" fill="#8C8C8C" text-anchor="start" xml:space="preserve"></text>
+<line x1="3" y1="233" x2="303" y2="233" fill="none" stroke="#8C8C8C" stroke-width="0.2"/>
+<line x1="3" y1="230.5" x2="3" y2="235.5" fill="none" stroke="#8C8C8C" stroke-width="0.25"/>
+<line x1="303" y1="230.5" x2="303" y2="235.5" fill="none" stroke="#8C8C8C" stroke-width="0.25"/>
+<text x="153" y="230" font-size="4.6" fill="#8C8C8C" text-anchor="middle" xml:space="preserve">300 mm</text>
+<line x1="309" y1="3" x2="309" y2="223" fill="none" stroke="#8C8C8C" stroke-width="0.2"/>
+<line x1="306.5" y1="3" x2="311.5" y2="3" fill="none" stroke="#8C8C8C" stroke-width="0.25"/>
+<line x1="306.5" y1="223" x2="311.5" y2="223" fill="none" stroke="#8C8C8C" stroke-width="0.25"/>
+<text x="306" y="113" font-size="4.6" fill="#8C8C8C" text-anchor="end" xml:space="preserve">220 mm</text>
+<text x="6" y="214" font-size="3.4" fill="#8C8C8C" text-anchor="start" xml:space="preserve">外尺寸 300 x 220 x 60 mm｜出血 3 mm｜CMYK｜标注页，不用于印刷</text>
+<text x="6" y="219" font-size="3.4" fill="#8C8C8C" text-anchor="start" xml:space="preserve">裁剪框 TrimBox 300 x 220，介质框 MediaBox 306 x 226，四边各 3 mm</text>
+</g>
+</g></svg>

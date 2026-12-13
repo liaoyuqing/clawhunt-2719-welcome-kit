@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="62mm" height="62mm" viewBox="0 0 62 62">
+<title>sticker 06 rings</title>
+<desc>Vector source, millimetre units. Layers: art, diecut.</desc>
+<defs></defs>
+<g id="page" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Noto Sans SC, Source Han Sans SC, sans-serif">
+<g id="art">
+<circle cx="31" cy="31" r="31" fill="#1F2A44" stroke="none"/>
+<circle cx="31" cy="31" r="21" fill="none" stroke="#E8DCC8" stroke-width="1.1"/>
+<circle cx="31" cy="31" r="14" fill="none" stroke="#E4572E" stroke-width="1.1"/>
+<circle cx="31" cy="31" r="7" fill="none" stroke="#E8DCC8" stroke-width="1.1"/>
+</g>
+<g id="diecut">
+<circle cx="31" cy="31" r="30" fill="none" stroke="#E4007F" stroke-width="0.35"/>
+</g>
+</g></svg>

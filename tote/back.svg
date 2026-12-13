@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386mm" height="426mm" viewBox="0 0 386 426">
+<title>tote back screen (single ink)</title>
+<desc>Vector source, millimetre units. Layers: art.</desc>
+<defs></defs>
+<g id="page" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Noto Sans SC, Source Han Sans SC, sans-serif">
+<g id="art">
+<text x="193" y="250" font-size="16" fill="#1F2A44" text-anchor="middle" xml:space="preserve">资源在这里开始连接</text>
+<line x1="123" y1="262" x2="263" y2="262" fill="none" stroke="#1F2A44" stroke-width="2"/>
+<polyline points="157,290 171,302 157,314" fill="none" stroke="#1F2A44" stroke-width="3"/>
+<polyline points="193,290 207,302 193,314" fill="none" stroke="#1F2A44" stroke-width="3"/>
+<polyline points="229,290 243,302 229,314" fill="none" stroke="#1F2A44" stroke-width="3"/>
+<text x="193" y="346" font-size="7" fill="#1F2A44" text-anchor="middle" xml:space="preserve">第 001 号会员 · 入会礼</text>
+</g>
+</g></svg>

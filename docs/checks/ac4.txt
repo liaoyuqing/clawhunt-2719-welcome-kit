@@ -1,0 +1,10 @@
+AC4 seamless pattern: 2x2 tiling shows no seam
+4.1   PASS tile SVG viewBox=0 0 100 100, wrap copies=9, clipPath=1, text elements=0
+4.2   PASS 2x2 proof 1182x1182 = 2 x tile 591x591
+4.3   PASS tile raster resolution = 591.0 px / 100 mm = 150.1 dpi (proof only; press art is vector)
+4.4   PASS 2x2 seam at 300 dpi: worst row delta 0/255, mean 0.00/255 (threshold max<=8, mean<=1.5)
+4.5   PASS rows with a visible step at the seam = 0 of 1182 (<= 1%)
+4.6   PASS seam delta / interior pixel delta = 0.00 (<= 2.0: the seam is not special)
+4.7   PASS negative control (same motifs, no wrap copies): mean 8.18/255, max 228/255 -> metric discriminates
+4.8   PASS page sizes: unit 100, 3x3 test 300, 2x2 200, wrap sheet 600 mm
+4.9   PASS tile colours ['#1f2a44', '#e4572e', '#e8dcc8'] inside the launch palette

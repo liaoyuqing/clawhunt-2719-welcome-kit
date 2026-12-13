@@ -1,0 +1,10 @@
+AC5 material/process/print spec + no real brands or trademarks
+5.1   PASS spec table columns = ['物品', '推荐材质', '工艺', '颜色数', '印刷方式'] (need 材质/工艺/颜色数/印刷方式)
+5.2   PASS spec data rows = 5 (box, stickers, tote, notebook, pattern)
+5.3   PASS empty required cells = 0 []
+5.4   PASS spec colour counts vs measured art: 礼盒=4, 贴纸=4, 帆布袋=1, 笔记本=4, 图案=3
+5.5   PASS real brand/trademark tokens across 31 delivered text/vector files = 0 [] (the blocklist itself lives in src/brand.py and is excluded)
+5.6   PASS registered/trademark/copyright glyphs = 0 []
+5.7   PASS inner-lid welcome line = 19 characters (AC limit 30): 欢迎加入会员空间，从这里开始第一次对接
+5.8   PASS print files present for all five items (missing: none)
+5.9   PASS press files with RGB colour operators = 0 []

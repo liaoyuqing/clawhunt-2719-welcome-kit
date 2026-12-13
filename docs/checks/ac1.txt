@@ -1,0 +1,17 @@
+AC1 gift box dieline (300x220x60, fold + bleed + insert slots)
+1.1   PASS dieline PDF pages = 2 (expected 2: 1:1 blank + face frame)
+1.2   PASS face sheet MediaBox = 306.00 x 226.00 mm (expected 306 x 226 = 300x220 + 2x3 bleed)
+1.3   PASS TrimBox = 300.00 x 220.00 mm at (3.00, 3.00); bleed L/T/R/B = 3.00/3.00/3.00/3.00 mm (expected 300x220, all 3.0)
+1.4   PASS PDF optional-content layers = annot, art, bleed, cut, fold, insert (need cut/fold/bleed/insert)
+1.5   PASS dashed fold lines in 1:1 sheet = 8 (4 per blank), dash = 2 mm / 2 mm (5.67 pt)
+1.6   PASS raster images in dieline = 0 (vector only)
+1.7   PASS vector paths on the 1:1 sheet = 27
+1.8   PASS cut layer closed polygons = 2 (lid + base)
+1.9   PASS lid blank face = 300.00 x 220.00 mm, skirt depth 45.00 mm (expected 300 x 220 x 45)
+1.10  PASS base blank face = 297.00 x 217.00 mm, wall 28.00 mm (expected 297 x 217 x 28, 1.5 mm clearance)
+1.11  PASS outer height = lid 45 + base 28 - overlap 13 = 60 mm (AC: 60)
+1.12  PASS insert slots = 6, sizes 6x60/60x6 (expected 6: 60x6 and 6x60)
+1.13  PASS all slot origins inside the base blank (min x=508.0, min y=60.0 mm)
+1.14  PASS bleed layer = 4 polygons (2 cut references + 2 offsets); offset from each cut path = 3.00/3.00/3.00/3.00  3.00/3.00/3.00/3.00 mm (expected 3.0 on four sides)
+1.15  PASS dimension labels on 1:1 sheet: 300 220 60 45 28 13 mm
+1.16  PASS face sheet carries 300/220/60 + bleed note

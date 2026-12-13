@@ -1,0 +1,12 @@
+AC3 tote bag: one ink, front and back
+3.0.front.svg PASS exists: tote/front.svg
+3.0.back.svg PASS exists: tote/back.svg
+3.0.tote-front.pdf PASS exists: press/tote-front.pdf
+3.0.tote-back.pdf PASS exists: press/tote-back.pdf
+3.1   PASS MediaBox = 386.0 x 426.0 mm (380x420 + 3 mm bleed)
+3.2   PASS TrimBox = 380 x 420 mm on both sides
+3.3   PASS distinct CMYK values across front+back = 1 [(0.95, 0.8, 0.45, 0.55)] (single ink)
+3.4   PASS vector art colours = ['#1f2a44'] (expected only #1F2A44)
+3.5   PASS shading/SMask objects = 0, RGB or translucent operators = 0
+3.6   PASS front vs back pixel difference = 15.7 (two different screens)
+3.7   PASS art distance to trim edge front=94/106/94/122 back=120/259/120/161 mm (>= 40 mm screen safe area)
