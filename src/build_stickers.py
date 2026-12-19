@@ -1,7 +1,8 @@
-"""Eight die-cut stickers, each with its own die-cut layer and 1 mm art bleed.
+"""Eight die-cut stickers, each with its own die-cut layer and 3 mm art bleed.
 
 Sources: stickers/diecut-01.svg .. diecut-08.svg (layers: art + diecut)
-Print:   press/sticker-01.pdf .. sticker-08.pdf (CMYK, OCG layer per file)
+Print:   press/sticker-01.pdf .. sticker-08.pdf (CMYK, OCG layer per file,
+         3 mm bleed on every side: page = die-cut size + 6 mm)
 Proof:   stickers/diecut-only.pdf (8 closed cut paths, no fill)
 """
 from __future__ import annotations
@@ -17,7 +18,7 @@ NAVY, SAND, ORANGE, WHITE = PALETTE["navy"], PALETTE["sand"], PALETTE["orange"],
 CUT = "#E4007F"
 
 R = 30.0          # die-cut radius (60 mm sticker)
-BLEED = 1.0       # art bleed outside the cut line
+BLEED = 3.0       # art bleed outside the cut line (mm, every side)
 
 # name, label, disc colour, ink colour, decoration
 DESIGNS = [
@@ -37,6 +38,14 @@ def _circle_sticker(name, label, bg, ink, deco):
     c = W / 2
     dr = Drawing(W, W, "sticker %s %s" % (name, label or deco), layers=["art", "diecut"])
     dr.circle(c, c, R + BLEED, "art", fill=bg)
+    if bg == WHITE:
+        # White ground prints as paper white, which would leave the 3 mm bleed
+        # visually blank. Carry the existing ink into a ring that sits wholly
+        # between the cut line (r = R) and the bleed line (r = R + BLEED, +0.1
+        # to overfill the page edge). It is trimmed away with the waste, so the
+        # finished face of the sticker is unchanged.
+        ring_w = 3.1
+        dr.circle(c, c, R + BLEED + 0.1 - ring_w / 2.0, "art", stroke=ink, width=ring_w)
     if deco == "ring":
         dr.circle(c, c, R - 4, "art", stroke=ink, width=0.8)
     elif deco == "rule":
@@ -59,12 +68,13 @@ def _circle_sticker(name, label, bg, ink, deco):
 
 
 def _oval_sticker(name, bg, ink):
-    W, H = 92.0, 52.0
+    W, H = 90.0 + 2 * BLEED, 50.0 + 2 * BLEED
     dr = Drawing(W, H, "sticker %s grid oval" % name, layers=["art", "diecut"])
-    dr.oval(W / 2, H / 2, 46, 26, "art", fill=bg)
+    dr.oval(W / 2, H / 2, W / 2, H / 2, "art", fill=bg)
     for i in range(5):
         for j in range(3):
-            dr.circle(14 + i * 16, 13 + j * 13, 1.7, "art", fill=SAND if (i + j) % 2 == 0 else ORANGE)
+            dr.circle(W / 2 - 32 + i * 16, H / 2 - 13 + j * 13, 1.7, "art",
+                      fill=SAND if (i + j) % 2 == 0 else ORANGE)
     dr.oval(W / 2, H / 2, 45, 25, "diecut", stroke=CUT, width=0.35)
     return dr
 
@@ -81,7 +91,7 @@ def build():
         trim = (BLEED, BLEED, dr.w - 2 * BLEED, dr.h - 2 * BLEED)
         dr.pdf(os.path.join(HERE, "press", "sticker-%s.pdf" % name), trim=trim,
                title="sticker %s (CMYK, die-cut layer)" % name,
-               subject="die-cut sticker, art bleed 1 mm")
+               subject="die-cut sticker, art bleed 3 mm, CMYK")
 
     # die-cut only proof sheet: 8 closed paths, no fill
     sheet = Drawing(640.0, 90.0, "die-cut paths only", layers=["diecut"])

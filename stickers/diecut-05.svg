@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="62mm" height="62mm" viewBox="0 0 62 62">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="66mm" height="66mm" viewBox="0 0 66 66">
 <title>sticker 05 路演</title>
 <desc>Vector source, millimetre units. Layers: art, diecut.</desc>
 <defs></defs>
 <g id="page" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Noto Sans SC, Source Han Sans SC, sans-serif">
 <g id="art">
-<circle cx="31" cy="31" r="31" fill="#E4572E" stroke="none"/>
-<circle cx="31" cy="31" r="26.5" fill="none" stroke="#FFFFFF" stroke-width="0.7" stroke-dasharray="2 1.6"/>
-<text x="31" y="36" font-size="13" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">路演</text>
+<circle cx="33" cy="33" r="33" fill="#E4572E" stroke="none"/>
+<circle cx="33" cy="33" r="26.5" fill="none" stroke="#FFFFFF" stroke-width="0.7" stroke-dasharray="2 1.6"/>
+<text x="33" y="38" font-size="13" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">路演</text>
 </g>
 <g id="diecut">
-<circle cx="31" cy="31" r="30" fill="none" stroke="#E4007F" stroke-width="0.35"/>
+<circle cx="33" cy="33" r="30" fill="none" stroke="#E4007F" stroke-width="0.35"/>
 </g>
 </g></svg>

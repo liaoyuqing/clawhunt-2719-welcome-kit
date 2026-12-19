@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="92mm" height="52mm" viewBox="0 0 92 52">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="96mm" height="56mm" viewBox="0 0 96 56">
 <title>sticker 08 grid oval</title>
 <desc>Vector source, millimetre units. Layers: art, diecut.</desc>
 <defs></defs>
 <g id="page" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Noto Sans SC, Source Han Sans SC, sans-serif">
 <g id="art">
-<ellipse cx="46" cy="26" rx="46" ry="26" fill="#1F2A44" stroke="none"/>
-<circle cx="14" cy="13" r="1.7" fill="#E8DCC8" stroke="none"/>
-<circle cx="14" cy="26" r="1.7" fill="#E4572E" stroke="none"/>
-<circle cx="14" cy="39" r="1.7" fill="#E8DCC8" stroke="none"/>
-<circle cx="30" cy="13" r="1.7" fill="#E4572E" stroke="none"/>
-<circle cx="30" cy="26" r="1.7" fill="#E8DCC8" stroke="none"/>
-<circle cx="30" cy="39" r="1.7" fill="#E4572E" stroke="none"/>
-<circle cx="46" cy="13" r="1.7" fill="#E8DCC8" stroke="none"/>
-<circle cx="46" cy="26" r="1.7" fill="#E4572E" stroke="none"/>
-<circle cx="46" cy="39" r="1.7" fill="#E8DCC8" stroke="none"/>
-<circle cx="62" cy="13" r="1.7" fill="#E4572E" stroke="none"/>
-<circle cx="62" cy="26" r="1.7" fill="#E8DCC8" stroke="none"/>
-<circle cx="62" cy="39" r="1.7" fill="#E4572E" stroke="none"/>
-<circle cx="78" cy="13" r="1.7" fill="#E8DCC8" stroke="none"/>
-<circle cx="78" cy="26" r="1.7" fill="#E4572E" stroke="none"/>
-<circle cx="78" cy="39" r="1.7" fill="#E8DCC8" stroke="none"/>
+<ellipse cx="48" cy="28" rx="48" ry="28" fill="#1F2A44" stroke="none"/>
+<circle cx="16" cy="15" r="1.7" fill="#E8DCC8" stroke="none"/>
+<circle cx="16" cy="28" r="1.7" fill="#E4572E" stroke="none"/>
+<circle cx="16" cy="41" r="1.7" fill="#E8DCC8" stroke="none"/>
+<circle cx="32" cy="15" r="1.7" fill="#E4572E" stroke="none"/>
+<circle cx="32" cy="28" r="1.7" fill="#E8DCC8" stroke="none"/>
+<circle cx="32" cy="41" r="1.7" fill="#E4572E" stroke="none"/>
+<circle cx="48" cy="15" r="1.7" fill="#E8DCC8" stroke="none"/>
+<circle cx="48" cy="28" r="1.7" fill="#E4572E" stroke="none"/>
+<circle cx="48" cy="41" r="1.7" fill="#E8DCC8" stroke="none"/>
+<circle cx="64" cy="15" r="1.7" fill="#E4572E" stroke="none"/>
+<circle cx="64" cy="28" r="1.7" fill="#E8DCC8" stroke="none"/>
+<circle cx="64" cy="41" r="1.7" fill="#E4572E" stroke="none"/>
+<circle cx="80" cy="15" r="1.7" fill="#E8DCC8" stroke="none"/>
+<circle cx="80" cy="28" r="1.7" fill="#E4572E" stroke="none"/>
+<circle cx="80" cy="41" r="1.7" fill="#E8DCC8" stroke="none"/>
 </g>
 <g id="diecut">
-<ellipse cx="46" cy="26" rx="45" ry="25" fill="none" stroke="#E4007F" stroke-width="0.35"/>
+<ellipse cx="48" cy="28" rx="45" ry="25" fill="none" stroke="#E4007F" stroke-width="0.35"/>
 </g>
 </g></svg>

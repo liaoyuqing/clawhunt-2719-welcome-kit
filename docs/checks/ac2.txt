@@ -3,11 +3,11 @@ AC2 eight stickers, one die-cut layer each
 2.2   PASS sources with both art and diecut groups = 8/8
 2.3   PASS die-cut layer holds one closed outline, no fill, 0.35 mm cut colour
 2.4   PASS die-cut geometry: 7 x 60 mm circles + 1 x 90x50 mm oval
-2.5   PASS art bleed beyond each cut line = 1.00/1.00/1.00/1.00/1.00/1.00/1.00/1.00 mm (expected 1.0)
+2.5   PASS art bleed beyond each cut line = 3.00/3.00/3.00/3.00/3.00/3.00/3.00/3.00 mm (expected 3.0)
 2.6   PASS sticker print PDFs = 8 (expected 8)
 2.7   PASS TrimBox set = [(60, 60), (90, 50)] (expected 60x60 and 90x50)
 2.8   PASS every sticker PDF carries both layers: [('art', 'diecut')]
-2.9   PASS MediaBox = TrimBox + 2.0 mm on all eight (1 mm bleed per side)
+2.9   PASS MediaBox = TrimBox + 6.0 mm on all eight (3 mm bleed per side)
 2.10  PASS raster images in sticker PDFs = 0
-2.11  PASS pairwise artwork difference: min 10.9 / mean 85.3 over 28 pairs (all eight distinct)
+2.11  PASS pairwise artwork difference: min 9.6 / mean 84.0 over 28 pairs (all eight distinct)
 2.12  PASS diecut-only sheet: 8 closed paths, 0 with fill (expected 8 / 0)

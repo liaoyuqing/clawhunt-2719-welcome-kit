@@ -1,4 +1,10 @@
-"""Seamless pattern: SVG source, vector CMYK tile and seam proofs."""
+"""Seamless pattern: SVG source, vector CMYK tile, seam proofs and two press sheets.
+
+The press sheets (press/pattern-2x2.pdf and press/pattern-wrap.pdf) carry 3 mm
+of pattern on every side beyond the finished size: the tile origin is shifted
+by the bleed so the TrimBox shows exactly the finished 2x2 / 6x6 tiling and the
+surrounding bleed band continues the same periodic pattern.
+"""
 from __future__ import annotations
 
 import os
@@ -12,6 +18,7 @@ from vec import Drawing
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NAVY, SAND, ORANGE = PALETTE["navy"], PALETTE["sand"], PALETTE["orange"]
+BLEED = 3.0       # mm of pattern on every side of the two press sheets
 
 STYLE = {
     "navy": ("#1F2A44", 1.0),
@@ -71,14 +78,15 @@ def tile_svg(path, wraps=True):
         fh.write(doc)
 
 
-def tile_drawing(wraps=True, size=TILE, offset=0.0):
-    dr = Drawing(size, size, "pattern tile %.0fmm" % size, layers=["art"])
+def tile_drawing(wraps=True, size=TILE, bleed=0.0):
+    """Pattern of finished size `size`; the page adds `bleed` mm on every side."""
+    dr = Drawing(size + 2 * bleed, size + 2 * bleed, "pattern tile %.0fmm" % size, layers=["art"])
     reps = []
     if wraps:
         n = int(round(size / TILE))
         for i in range(-1, n + 1):
             for j in range(-1, n + 1):
-                reps.append((i * TILE - offset, j * TILE - offset))
+                reps.append((i * TILE + bleed, j * TILE + bleed))
     else:
         reps.append((0.0, 0.0))
     for m, _, _ in copies(wrap=False):
@@ -126,15 +134,17 @@ def build():
     draw.pdf(os.path.join(HERE, "pattern", "pattern-unit.pdf"), trim=(0, 0, TILE, TILE),
              title="seamless pattern tile 100x100 mm (CMYK)")
 
-    tile_drawing(wraps=True, size=TILE * 2).pdf(
-        os.path.join(HERE, "press", "pattern-2x2.pdf"), trim=(0, 0, 200, 200),
-        title="seamless pattern 2x2 (200x200 mm, CMYK)")
+    tile_drawing(wraps=True, size=TILE * 2, bleed=BLEED).pdf(
+        os.path.join(HERE, "press", "pattern-2x2.pdf"),
+        trim=(BLEED, BLEED, 200, 200),
+        title="seamless pattern 2x2 (200x200 mm + 3 mm bleed, CMYK)")
     tile_drawing(wraps=True, size=TILE * 3).pdf(
         os.path.join(HERE, "pattern", "pattern-tile-test.pdf"), trim=(0, 0, 300, 300),
         title="seamless pattern 3x3 tile test (300x300 mm, CMYK)")
-    tile_drawing(wraps=True, size=TILE * 6).pdf(
-        os.path.join(HERE, "press", "pattern-wrap.pdf"), trim=(0, 0, 600, 600),
-        title="wrapping paper sheet 600x600 mm, 6x6 tiles (CMYK)")
+    tile_drawing(wraps=True, size=TILE * 6, bleed=BLEED).pdf(
+        os.path.join(HERE, "press", "pattern-wrap.pdf"),
+        trim=(BLEED, BLEED, 600, 600),
+        title="wrapping paper sheet 600x600 mm + 3 mm bleed, 6x6 tiles (CMYK)")
 
     # render the 100 mm tile at 300 dpi for the seam metric; 150 dpi for the proofs
     png_from_pdf(os.path.join(HERE, "pattern", "pattern-unit.pdf"), 150,

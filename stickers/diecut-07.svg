@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="62mm" height="62mm" viewBox="0 0 62 62">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="66mm" height="66mm" viewBox="0 0 66 66">
 <title>sticker 07 chevron</title>
 <desc>Vector source, millimetre units. Layers: art, diecut.</desc>
 <defs></defs>
 <g id="page" fill="none" stroke-linecap="round" stroke-linejoin="round" font-family="Noto Sans SC, Source Han Sans SC, sans-serif">
 <g id="art">
-<circle cx="31" cy="31" r="31" fill="#E8DCC8" stroke="none"/>
-<polyline points="19,21 27,31 19,41" fill="none" stroke="#1F2A44" stroke-width="2"/>
-<polyline points="31,21 39,31 31,41" fill="none" stroke="#1F2A44" stroke-width="2"/>
-<polyline points="43,21 51,31 43,41" fill="none" stroke="#1F2A44" stroke-width="2"/>
+<circle cx="33" cy="33" r="33" fill="#E8DCC8" stroke="none"/>
+<polyline points="21,23 29,33 21,43" fill="none" stroke="#1F2A44" stroke-width="2"/>
+<polyline points="33,23 41,33 33,43" fill="none" stroke="#1F2A44" stroke-width="2"/>
+<polyline points="45,23 53,33 45,43" fill="none" stroke="#1F2A44" stroke-width="2"/>
 </g>
 <g id="diecut">
-<circle cx="31" cy="31" r="30" fill="none" stroke="#E4007F" stroke-width="0.35"/>
+<circle cx="33" cy="33" r="30" fill="none" stroke="#E4007F" stroke-width="0.35"/>
 </g>
 </g></svg>

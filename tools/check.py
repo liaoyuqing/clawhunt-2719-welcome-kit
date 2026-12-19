@@ -320,8 +320,8 @@ def ac2():
             bleed_ok.append(float(aa.get("r")) - float(dd.get("r")))
         else:
             bleed_ok.append(float(aa.get("rx")) - float(dd.get("rx")))
-    check("2.5", all(near(v, 1.0, 0.01) for v in bleed_ok),
-          "art bleed beyond each cut line = %s mm (expected 1.0)" % "/".join("%.2f" % v for v in bleed_ok))
+    check("2.5", all(near(v, 3.0, 0.01) for v in bleed_ok),
+          "art bleed beyond each cut line = %s mm (expected 3.0)" % "/".join("%.2f" % v for v in bleed_ok))
 
     pages = []
     for i in range(1, 9):
@@ -341,8 +341,8 @@ def ac2():
           "TrimBox set = %s (expected 60x60 and 90x50)" % sorted(trims))
     check("2.8", all(pg[4] == {"art", "diecut"} for pg in pages),
           "every sticker PDF carries both layers: %s" % sorted({tuple(sorted(pg[4])) for pg in pages}))
-    check("2.9", all(near(pg[0], pg[2] + 2, 0.05) and near(pg[1], pg[3] + 2, 0.05) for pg in pages),
-          "MediaBox = TrimBox + 2.0 mm on all eight (1 mm bleed per side)")
+    check("2.9", all(near(pg[0], pg[2] + 6, 0.05) and near(pg[1], pg[3] + 6, 0.05) for pg in pages),
+          "MediaBox = TrimBox + 6.0 mm on all eight (3 mm bleed per side)")
     check("2.10", all(pg[5] == 0 for pg in pages), "raster images in sticker PDFs = %d" % sum(pg[5] for pg in pages))
 
     imgs = []
@@ -487,9 +487,9 @@ def ac4():
         doc.close()
     check("4.8", near(sizes["pattern/pattern-unit.pdf"][0], 100) and
           near(sizes["pattern/pattern-tile-test.pdf"][0], 300) and
-          near(sizes["press/pattern-2x2.pdf"][0], 200) and
-          near(sizes["press/pattern-wrap.pdf"][0], 600),
-          "page sizes: unit %.0f, 3x3 test %.0f, 2x2 %.0f, wrap sheet %.0f mm"
+          near(sizes["press/pattern-2x2.pdf"][0], 206) and near(sizes["press/pattern-2x2.pdf"][1], 206) and
+          near(sizes["press/pattern-wrap.pdf"][0], 606) and near(sizes["press/pattern-wrap.pdf"][1], 606),
+          "page sizes: unit %.0f, 3x3 test %.0f (proofs at finished size); press 2x2 %.0f, press wrap sheet %.0f mm (finished + 6 mm bleed)"
           % (sizes["pattern/pattern-unit.pdf"][0], sizes["pattern/pattern-tile-test.pdf"][0],
              sizes["press/pattern-2x2.pdf"][0], sizes["press/pattern-wrap.pdf"][0]))
 
@@ -622,6 +622,109 @@ def ac5():
     return True
 
 
+# -------------------------------------------- press bleed (rework 1, buyer Q1)
+PRESS_BLEED = 3.0   # mm required on every side of every print file
+INK_TOL = 6         # channel delta from paper white counted as rendered artwork
+PRESS_BLEED_AUDIT = (
+    [("press/sticker-%02d.pdf" % i, (60.0, 60.0)) for i in range(1, 8)]
+    + [("press/sticker-08.pdf", (90.0, 50.0)),
+       ("press/pattern-2x2.pdf", (200.0, 200.0)),
+       ("press/pattern-wrap.pdf", (600.0, 600.0))]
+)
+
+
+def edge_ink(img):
+    """Scan the outermost pixel row/column on each side of a rendered PDF page.
+
+    Returns {side: (max delta from paper white, pixels with delta > INK_TOL)}.
+    A blank bleed margin renders exactly as paper white (delta 0); artwork that
+    is really painted up to the bleed line leaves non-white pixels on the edge.
+    """
+    px = img.load()
+    w, h = img.size
+
+    def delta(x, y):
+        r, g, b = px[x, y]
+        return max(255 - r, 255 - g, 255 - b)
+
+    sides = {
+        "L": [delta(0, y) for y in range(h)],
+        "R": [delta(w - 1, y) for y in range(h)],
+        "T": [delta(x, 0) for x in range(w)],
+        "B": [delta(x, h - 1) for x in range(w)],
+    }
+    return {k: (max(v), sum(1 for d in v if d > INK_TOL)) for k, v in sides.items()}
+
+
+def press_bleed():
+    """Rework 1: the 10 print files whose bleed was short of the 3 mm scope."""
+    sec("BLEED ten print files: MediaBox = finished size + 3 mm per side, artwork to the edge")
+    present = [p for p, _ in PRESS_BLEED_AUDIT if exists(p)]
+    check("B.1", len(present) == len(PRESS_BLEED_AUDIT),
+          "press PDFs in the bleed audit = %d/%d (stickers 01-08, pattern-2x2, pattern-wrap)"
+          % (len(present), len(PRESS_BLEED_AUDIT)))
+
+    measured = []
+    geom_ok = True
+    for i, (path, (fin_w, fin_h)) in enumerate(PRESS_BLEED_AUDIT):
+        cid = "B.%d" % (i + 2)
+        if not exists(path):
+            check(cid, False, "missing " + path)
+            geom_ok = False
+            continue
+        doc = pdf(path)
+        pg = doc[0]
+        w, h = page_wh_mm(pg)
+        tx, ty, tw, th = trim_wh_mm(pg)
+        bl = (tx, ty, w - tx - tw, h - ty - th)
+        ok = (near(w, fin_w + 2 * PRESS_BLEED, 0.05) and near(h, fin_h + 2 * PRESS_BLEED, 0.05)
+              and near(tw, fin_w, 0.05) and near(th, fin_h, 0.05)
+              and all(near(v, PRESS_BLEED, 0.05) for v in bl))
+        geom_ok = geom_ok and ok
+        measured.append((path, w, h, tw, th, bl))
+        doc.close()
+        check(cid, ok,
+              "%s MediaBox %.2f x %.2f mm, TrimBox %.2f x %.2f mm at (%.2f, %.2f); bleed L/T/R/B = %s mm (expected finished %.0f x %.0f + 2 x %.0f)"
+              % (path, w, h, tw, th, tx, ty, "/".join("%.2f" % v for v in bl), fin_w, fin_h, PRESS_BLEED))
+
+    good_sides = sum(1 for m in measured for v in m[5] if near(v, PRESS_BLEED, 0.05))
+    check("B.12", len(measured) == 10 and geom_ok,
+          "10/10 press PDFs: MediaBox = TrimBox + %.1f mm on every side; sides at %.2f mm bleed = %d/%d"
+          % (2 * PRESS_BLEED, PRESS_BLEED, good_sides, len(measured) * 4))
+
+    rgb_files, no_cmyk = [], []
+    for path, _ in PRESS_BLEED_AUDIT:
+        if not exists(path):
+            continue
+        doc = pdf(path)
+        pg = doc[0]
+        if rgb_ops(pg):
+            rgb_files.append(path)
+        if not cmyk_colors(pg):
+            no_cmyk.append(path)
+        doc.close()
+    check("B.13", not rgb_files and not no_cmyk,
+          "CMYK colour on the 10 press PDFs: files with RGB operators = %d, files without CMYK operators = %d"
+          % (len(rgb_files), len(no_cmyk)))
+
+    for i, (path, _) in enumerate(PRESS_BLEED_AUDIT):
+        cid = "B.%d" % (i + 14)
+        if not exists(path):
+            check(cid, False, "missing " + path)
+            continue
+        doc = pdf(path)
+        img = raster(doc[0], 300)
+        doc.close()
+        scan = edge_ink(img)
+        ok = all(cnt > 0 for _, cnt in scan.values())
+        check(cid, ok,
+              "%s at 300 dpi: rendered ink pixels on outermost L/R/T/B edge = %d/%d/%d/%d (max delta from paper white %d/%d/%d/%d, threshold > %d)"
+              % (path, scan["L"][1], scan["R"][1], scan["T"][1], scan["B"][1],
+                 scan["L"][0], scan["R"][0], scan["T"][0], scan["B"][0], INK_TOL))
+        del img
+    return True
+
+
 # ------------------------------------------------------------------ repo meta
 def meta():
     sec("REPO hygiene and reproducibility")
@@ -673,7 +776,7 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8")
     except Exception:
         pass
-    ac1(); ac2(); ac3(); ac4(); ac5(); meta()
+    ac1(); ac2(); ac3(); ac4(); press_bleed(); ac5(); meta()
 
     quiet = "--quiet" in sys.argv
     logdir = rel("docs", "checks")
